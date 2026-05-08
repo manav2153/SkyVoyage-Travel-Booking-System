@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkyVoyage Travel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SkyVoyage Travel Booking System</h1>
+        <p>Book Flights, Hotels & Destinations</p>
+    </header>
+
+    <section class="cards" id="cards"></section>
+
+    <section class="booking-form">
+        <h2>Book Your Trip</h2>
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="text" id="destination" placeholder="Destination">
+        <input type="text" id="hotel" placeholder="Hotel">
+        <input type="text" id="flight" placeholder="Flight">
+        <input type="number" id="amount" placeholder="Total Amount">
+        <button onclick="bookTrip()">Book Now</button>
+    </section>
+
+    <section class="bookings">
+        <h2>Bookings</h2>
+        <ul id="bookingList"></ul>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
